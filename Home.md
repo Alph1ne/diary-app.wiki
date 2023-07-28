@@ -11,4 +11,4 @@ This addresses the challenge of people that struggle with tough problems like st
 ## Risks
 * The cost of internet access
 * Resistance from users not interested in sharing their experiences using the platform
-* Data security concerns to prevent unwanted data breeches.
+* Data security concerns to prevent unwanted data breaches.
