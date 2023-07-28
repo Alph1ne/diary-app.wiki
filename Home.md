@@ -6,5 +6,9 @@ This addresses the challenge of people that struggle with tough problems like st
 ## In Scope
 ## Features to be implemented
 * User registration: Users can sign up and create profiles with their personal details.
-* 
+* Add entries: users can add entries with a date and text
+* Attach pictures: users can attach pictures and add to their experiences
+## Risks
+* The cost of internet access
+* Resistance from users not interested in sharing their experiences using the platform
 
